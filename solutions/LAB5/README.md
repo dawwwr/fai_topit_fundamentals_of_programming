@@ -177,14 +177,18 @@ student activate s001
         <td>Найти лабораторную </td>
     </tr>
 </table>
+
 Пример:
+
 ```python
 lab add lab01 "Основы Python" 100
 lab list
 lab show lab01
 lab search Python
 ```
-6.4. Регистрация и проверка работ
+
+### 6.4. Регистрация и проверка работ
+
 <table>
     <tr>
         <th>Команда</th>
@@ -207,12 +211,15 @@ lab search Python
         <td>Просмотреть историю попыток </td>
     </tr>
 </table>
+
 Пример:
+
 ```python
 submit s001 lab01 85
 accept s001 lab01 1
 history s001 lab01
 ```
+
 При регистрации попытки приложение автоматически определяет её номер.
 
 ### 6.5. Отчёты и статистика
